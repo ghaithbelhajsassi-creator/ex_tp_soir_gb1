@@ -1,1 +1,2 @@
 Liste des absances des etudiants GB1 en formation IA generative
+Liste des absences des etudiants GB1 en formation machine learning
